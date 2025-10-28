@@ -1,0 +1,7 @@
+"""
+Name:  Noorey Istokhorov
+Email: Nooreip@gmail.com
+Account name for my GitHub account
+""""
+
+Nooreip
